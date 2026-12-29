@@ -1,22 +1,22 @@
 # Hatırlatıcı · Android
 
-**[0.50.0 telefon APK’sını indir](https://github.com/Eurus32/hatirlatici-downloads/releases/download/android-0.50.0-pilot/Hatirlatici-0.50.0-android-arm64-test.apk)** · Android 7 ve üzeri · ARM64 · 24,59 MB
+**[Telefon için 0.51.0 APK’yı indir](https://github.com/Eurus32/hatirlatici-downloads/releases/download/android-0.51.0-pilot/Hatirlatici-0.51.0-android-arm64-test.apk)** · Android 7 ve üzeri · ARM64
 
-[Wear OS saat APK’sını indir](https://github.com/Eurus32/hatirlatici-downloads/releases/download/android-0.50.0-pilot/Hatirlatici-0.50.0-wear-os.apk) · Yalnızca saate kurun · 4,43 MB
+[Wear OS için 0.51.0 saat APK’sını indir](https://github.com/Eurus32/hatirlatici-downloads/releases/download/android-0.51.0-pilot/Hatirlatici-0.51.0-wear-os.apk) · Yalnızca saate kurun.
 
-GitHub hesabı gerekmez. Telefon paketini açın. Hatırlatıcı yüklüyse uygulamayı kaldırmadan **Güncelle** seçeneğine dokunun.
+GitHub hesabı gerekmez. Telefon uygulaması yüklüyse kaldırmadan **Güncelle** seçeneğini kullanın. Pilot hesabınızla **Daha fazla → Güncellemeler → İndir ve kur** adımlarını da kullanabilirsiniz. Sunucu geçici olduğu için adres değişirse telefon paketini GitHub’dan indirin.
 
-Pilot sunucusuna bağlı hesabınızda **Daha fazla → Güncellemeler → İndir ve kur** adımlarını da kullanabilirsiniz. Geçici pilot adresi değişirse yukarıdaki bağlantıdan güncel paketi indirin.
+## 0.51.0 · Android
 
-## 0.50.0 · Android pilotu
+- **Bugün → ⋯ → Günü planla** ile günlük çizelgeyi açın. Bir karta basılı tutup başka saate sürükleyin. Saat simgesiyle dakika da seçebilirsiniz. Tekrarda yalnızca seçili gerçekleşme taşınır.
+- **Daha fazla → Ana ekranı düzenle** ile çizelgeyi ve hafta şeridini gösterin. Yeni deniz feneri, uygulama simgesi ve AMOLED siyah tema eklendi.
+- **Hızlı girişte** “Yarın akşam 7’de İpek’i ara”, “Hafta içi 08:00 Toplantı” veya “İki saat sonra çay” yazın. Öneriyi inceleyip uygulayın.
+- **Akıllı planlama** bölümünde tek seferlik bir göreve en çok 12 ön koşul bağlayabilirsiniz. İzin verdiğiniz görevler uygulama ön plandayken uygun bir zamana taşınabilir. Taşımayı geri alabilirsiniz.
+- **Daha fazla → Cihaz denetimi** ile bildirim kuyruğunu yenileyin, 15 saniyelik denemeyi başlatın ve Android’in bildirdiği kapanma nedenlerine bakın. Dakik bildirimler isteğe bağlı özel izin kullanır. Android kısıtları teslimi etkileyebilir.
+- **Yedekle ve geri yükle** son üç kopyayı bu cihazda tutar. Otomatik yedeklemeyi isterseniz açın. Uygulamayı kaldırmak kopyaları da siler.
+- **Konum hatırlatmaları** pilot sürümünde Google Play hizmetleriyle çalışır. Giriş veya çıkış, yarıçap, gün, zaman ve süre seçin. Bildirim, hassas konum ve arka plan izni gerekir.
+- **Haftam** ve **Günlük ajanda** widget’ları plan başlıklarını göstermeden durum sunar. Wear OS uygulamasında ayrıca izin vererek görev tamamlayabilir veya 10 dakika erteleyebilirsiniz.
 
-- **Takvim → Takvim eşitleme** üzerinden yazılabilir bir takvim seçin. Tüm uygun kayıtları aktarmak için **Yeni kayıtları da otomatik bağla** seçeneğini açın. Silme ve çakışmalarda onay istenir.
-- **Arka plan ve pil** bölümünde Hızlı, Dengeli, Pil dostu ve Yalnızca açıkken seçenekleri bulunur. Varsayılan Dengeli modudur. Uygulama kapalıyken Android takvim değişikliklerini bildirir. Yedek kontroller ilk üç modda yaklaşık 30 dakika, bir saat ve dört saat arayla planlanır. Android pil kısıtları çalışmayı erteleyebilir. Zorla durdurduysanız Hatırlatıcı’yı yeniden açın.
-- **Tekrar** için bitiş tarihi veya gerçekleşme sayısı seçin, tarihleri atlayın, ayın son gününe veya belirli bir hafta gününe planlayın. Android’de kayıpsız gösterilemeyen kurallar uygulamada kalır. Davetler ve ayrı düzenlenmiş bazı seriler salt okunur.
-- Ekran kapalıyken gereksiz zamanlayıcılar durur. Hesapta değişiklik yoksa sorgular seyrekleşir. Bulut takvimine aktarım telefonun takvim hesabı ayarlarına bağlıdır.
-- **Gelen kutusu → Outlook’tan aktar** ile işaretli iletilerden seçtiğiniz konu başlıklarını aktarabilirsiniz. Microsoft Entra istemci kimliği ve oturum onayı gerekir. Sürekli posta erişimi yoktur.
-- İsteğe bağlı **Wear OS ajandası** bugün için en fazla altı açık planın başlığını ve saatini gösterir. Saat paketini yalnızca saate kurun. Telefonda **Daha fazla → Wear OS ajandası** üzerinden izin verin. Yakındaki eşlenmiş saat ve Google Play hizmetleri gerekir.
+Testler emülatörde ve otomatik test ortamlarında yapıldı. Fiziksel telefon, gerçek konum geçişi, eşlenmiş saat, 24 saatlik pil tüketimi ve canlı Google/Microsoft hesapları doğrulanmadı.
 
-Pilot denemeleri Android 16 emülatöründe yerel takvimle yapıldı. Gerçek telefonda uzun süreli pil tüketimi, kurumsal hesap izinleri, canlı Outlook, bulut takvimi ve fiziksel saat eşleşmesi doğrulanmadı.
-
-[Sürüm notları ve SHA-256 doğrulama dosyası](https://github.com/Eurus32/hatirlatici-downloads/releases/tag/android-0.50.0-pilot) · [Tüm sürümler](https://github.com/Eurus32/hatirlatici-downloads/releases)
+[Sürüm ve SHA-256 dosyası](https://github.com/Eurus32/hatirlatici-downloads/releases/tag/android-0.51.0-pilot) · [Diğer sürümler](https://github.com/Eurus32/hatirlatici-downloads/releases)
